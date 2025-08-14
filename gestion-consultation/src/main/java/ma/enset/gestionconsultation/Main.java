@@ -17,9 +17,11 @@ public class Main extends Application {
         stage.setTitle("Gestion Consultation");
         stage.setScene(scene);
         stage.show();
+        System.out.println("bonne sestion");
     }
 
     public static void main(String[] args) {
         launch();
     }
+    
 }
